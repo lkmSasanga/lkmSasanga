@@ -73,7 +73,7 @@ const malindu = {
 ## `> activity`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lkmSasanga&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1&count_private=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lkmSasanga&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1&count_private=true" alt="GitHub stats" />
   <img height="165" src="https://streak-stats.demolab.com?user=lkmSasanga&theme=tokyonight&hide_border=true&background=0d1117&ring=818cf8&fire=e879f9&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=64748b" alt="GitHub streak" />
 </p>
 
