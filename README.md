@@ -1,54 +1,90 @@
-<p align="right"> 
-<img src="https://komarev.com/ghpvc/?username=lkmSasanga&color=brightgreen" alt="watching_count" />
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=lkmSasanga&label=Profile%20views&color=0ea5e9&style=flat-square" alt="Profile views" />
 </p>
 
-<h1 align="center">Hi, I am Malindu Sasanga </h1>
-<h3 align="center"> <a href="https://www.linkedin.com/in/malindu-sasanga/">Full-Stack SE</a> | <a href="https://malindusasanga.medium.com/">Technical Writer</a> | <a href="https://www.youtube.com/channel/UCFkAu0Sun5OIkwJ2G8Cxeiw">Youtuber</a></h3>
+<p align="center">
+  <a href="https://malindusasanga.com/">
+    <img src="./assets/banner.svg" alt="Malindu Sasanga — Senior Full-Stack Engineer · AI & Agentic Systems" width="100%" />
+  </a>
+</p>
 
-<h4 align="center">🌟 I'm currently open to work. Excited to contribute to innovative projects! 🌟</h4>
+<p align="center">
+  <a href="https://malindusasanga.com/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/malindu-sasanga/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a>
+  <a href="https://malindusasanga.medium.com/"><img src="https://img.shields.io/badge/Medium-0d1117?style=for-the-badge&logo=medium&logoColor=818cf8" alt="Medium" /></a>
+  <a href="https://www.youtube.com/channel/UCFkAu0Sun5OIkwJ2G8Cxeiw"><img src="https://img.shields.io/badge/YouTube-0d1117?style=for-the-badge&logo=youtube&logoColor=e879f9" alt="YouTube" /></a>
+  <a href="mailto:lkmsasanga@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=e879f9" alt="Email" /></a>
+</p>
 
-<br/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=900&color=94A3B8&center=true&vCenter=true&width=700&lines=Building+production+systems+end+to+end+%E2%80%94+mobile%2C+web+%26+cloud;Shipping+LLM+integrations+and+agentic+workflows;Open+to+Senior+Full-Stack+%2F+AI+Engineering+roles+%C2%B7+Remote" alt="Typing intro" />
+</p>
 
-<!-- - 🔭 I’m currently working at Hello Stash -->
-
-- 👨‍💻 My portfolio is available at [malindusasanga.me](https://malindusasanga.com/)
-
-- 📝 My articles on [malindusasanga.medium.com](https://malindusasanga.medium.com/)
-
-- 📫 How to reach me **lkmsasanga@gmail.com**
-
-<img align="right" width=200px height=200px alt="side_sticker" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" />
-
-### **Tech Stack**
-
-![Next.js](https://img.shields.io/badge/-Next.js-05122A?style=flat&logo=Next.js)&nbsp;
-![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=React)&nbsp;
-![SvelteKit](https://img.shields.io/badge/-SvelteKit-05122A?style=flat&logo=Svelte)&nbsp;
-![Supabase](https://img.shields.io/badge/-Supabase-05122A?style=flat&logo=Supabase&logoColor=6a0dad)&nbsp;
-![Trigger.dev](https://img.shields.io/badge/-Trigger.dev-05122A?style=flat&logo=Trigger.dev)&nbsp;
-<br />
-![Wordpress](https://img.shields.io/badge/-Wordpress-05122A?style=flat&logo=Wordpress)&nbsp;
-![Strapi](https://img.shields.io/badge/-Strapi-05122A?style=flat&logo=strapi)&nbsp;
-![MongoDB](https://img.shields.io/badge/-MongoDB-05122A?style=flat&logo=MongoDB)&nbsp;
-![MySQL](https://img.shields.io/badge/-MySQL-05122A?style=flat&logo=MySQL)&nbsp;
-<br />
-![Firebase](https://img.shields.io/badge/-Firebase-05122A?style=flat&logo=Firebase)&nbsp;
-![Vercel](https://img.shields.io/badge/-Vercel-05122A?style=flat&logo=vercel)&nbsp;
-![AWS](https://img.shields.io/badge/-AWS-05122A?style=flat&logo=amazon)&nbsp;
-![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=Docker)&nbsp;
-<br />
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![GitLab](https://img.shields.io/badge/-GitLab-05122A?style=flat&logo=gitlab)&nbsp;
-![BitBucket](https://img.shields.io/badge/-BitBucket-05122A?style=flat&logo=bitbucket)&nbsp;
 <br />
 
-### **GitHub Stats**
+## `> about`
 
- <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=lkmSasanga&" alt="lkmSasanga" /></p>
- 
- <br />
- 
------
-Credits: [Malindu Sasanga](https://github.com/lkmSasanga)
+```ts
+const malindu = {
+  role:        "Senior Full-Stack Engineer",
+  experience:  "5+ years",
+  focus:       ["AI Engineering", "Agentic Systems", "Fintech", "Cloud Architecture"],
+  lastRole:    "Head of Software Engineering @ Brolly (AU fintech)",
+  certified:   ["AWS Certified AI Practitioner"],
+  learning:    ["LangChain / agentic AI", "AWS Developer Associate"],
+  basedIn:     "Sri Lanka 🇱🇰 · UTC+5:30 · open to remote",
+  writes:      "malindusasanga.medium.com",
+};
+```
 
-Last Edited on: 2024 April 30
+## `> what i build`
+
+<p align="center">
+  <img src="./assets/card-fintech.svg" width="32%" alt="Fintech Platforms" />
+  <img src="./assets/card-cloud.svg" width="32%" alt="Cloud Architecture" />
+  <img src="./assets/card-ai.svg" width="32%" alt="AI & Agents" />
+</p>
+
+## `> tech stack`
+
+<table>
+  <tr>
+    <td width="180"><b>Frontend & Mobile</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,svelte&theme=dark" alt="Frontend" /></td>
+  </tr>
+  <tr>
+    <td><b>Backend & Data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,nestjs,postgres,dynamodb,supabase,mongodb,mysql,firebase&theme=dark" alt="Backend" /></td>
+  </tr>
+  <tr>
+    <td><b>Cloud & DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,docker,vercel,githubactions,git,github,gitlab,bitbucket&theme=dark" alt="Cloud" /></td>
+  </tr>
+  <tr>
+    <td><b>AI</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" />
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" height="48" alt="LangChain" />
+      <img src="https://img.shields.io/badge/CrewAI-0d1117?style=for-the-badge&logoColor=white" height="48" alt="CrewAI" />
+    </td>
+  </tr>
+</table>
+
+## `> activity`
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lkmSasanga&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1&count_private=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=lkmSasanga&theme=tokyonight&hide_border=true&background=0d1117&ring=818cf8&fire=e879f9&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=64748b" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lkmSasanga/lkmSasanga/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lkmSasanga/lkmSasanga/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/lkmSasanga/lkmSasanga/output/github-snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="./assets/footer.svg" alt="Thanks for stopping by" width="100%" />
+</p>
